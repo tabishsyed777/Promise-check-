@@ -1,0 +1,21 @@
+* { box-sizing: border-box }
+body { margin: 0; color: #173f3d; background: #f7f6f0; font: 17px/1.5 'Open Sans', Arial, sans-serif }
+header, footer, .brand, .status { display: flex; align-items: center; justify-content: space-between }
+header, footer { margin: auto; width: min(90%, 980px); height: 82px; border-bottom: 1px solid #d3dcd4 }
+.brand { font-size: 24px; font-weight: 700; letter-spacing: -1px; gap: 11px }
+small, .member, footer { font-size: 12px; font-weight: 700; letter-spacing: 1.5px }
+header small { color: #638079; margin-left: auto; margin-right: 22px }
+.member { background: #d9e6dc; letter-spacing: .3px; border-radius: 24px; padding: 8px 18px }
+main { position: relative; display: flex; align-items: center; width: min(90%, 980px); min-height: 388px; margin: 38px auto; overflow: hidden; background: #fff; border: 1px solid #e0e3d9; border-radius: 22px }
+main::after { content: ''; position: absolute; inset: 0 0 0 63%; background: radial-gradient(ellipse 115% 59% at 95% 111%, #184945 63%, transparent 63.5%), radial-gradient(ellipse 135% 73% at 0% 99%, #4b8977 71%, transparent 71.5%), radial-gradient(ellipse 105% 63% at 100% 82%, #89b1a0 68%, transparent 68.5%), radial-gradient(circle at 63% 29%, #fff6d2 0 14%, transparent 14.3%), #f5c2a7 }
+article { width: 63%; padding: 36px 46px }
+h1 { font-weight: 600; font-size: 40px; line-height: 1.1; margin: 10px 0; letter-spacing: -1.8px }
+p { margin: 6px 0; color: #4e6360 }
+.status { border-block: 1px solid #e1e5dc; padding: 20px 0; margin: 24px 0 }
+b { font-size: 17px; color: #087458 }
+b.closed { color: #aa3c1a }
+button, strong { border: 0; border-radius: 30px; padding: 12px 22px; color: #fff; font: 600 16px/1.5 'Open Sans', Arial, sans-serif; background: #174540 }
+strong:not([hidden]) { display: inline-block; background: #e1f1e9; color: #13624d }
+.meta { font-size: 12px; margin: 16px 0 0 }
+footer { color: #597069; border-top: 1px solid #d3dcd4; border-bottom: 0; height: 52px; font-weight: normal }
+@media (max-width: 700px) { main::after, header small { display: none } article { width: 100%; padding: 24px } }
