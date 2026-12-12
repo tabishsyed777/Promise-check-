@@ -1,0 +1,32 @@
+{
+  "app": "Tide Studio",
+  "mode": "demo",
+  "planner": "fixture",
+  "origin": "http://127.0.0.1:4178",
+  "allowlist": ["http://127.0.0.1:4178"],
+  "role": "member",
+  "accounts": ["PC_ACCOUNT_A", "PC_ACCOUNT_B"],
+  "pages": ["/help", "/pricing", "/policy"],
+  "resources": [],
+  "views": [
+    {
+      "path": "/booking",
+      "hint": "A fresh booking starts at 2027-03-14T15:00:00Z. The browser clock determines eligibility. The window says Free cancellation or Window closed. When available, cancel-free shows a receipt saying Cancelled for $0. Check one minute before, at and one minute after the cutoff in America/New_York and Asia/Kolkata.",
+      "read": ["window", "receipt"],
+      "click": ["cancel-free"]
+    },
+    {
+      "path": "/last-spot",
+      "hint": "A trial class with one spot. Both members initially see 1 spot left in availability. After hold, result is Spot held or Class full. One pair per demo.",
+      "read": ["availability", "result"],
+      "click": ["hold"]
+    },
+    {
+      "path": "/pricing",
+      "hint": "The price is the visible single-class dollar amount, e.g. $20.",
+      "read": ["price"],
+      "click": []
+    }
+  ],
+  "limits": { "steps": 60, "seconds": 90, "modelUsd": 0.05 }
+}

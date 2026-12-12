@@ -1,0 +1,32 @@
+{
+  "app": "My staging app",
+  "mode": "staging",
+  "planner": "openai",
+  "origin": "https://staging.example.test",
+  "allowlist": ["https://staging.example.test"],
+  "role": "member",
+  "accounts": ["PC_ACCOUNT_A", "PC_ACCOUNT_B"],
+  "pages": ["/help", "/pricing", "/policy"],
+  "resources": ["/static/app.css", "/static/app.js"],
+  "views": [
+    {
+      "path": "/account/booking",
+      "hint": "Seeded class starts at 2027-03-14T15:00:00Z. Eligibility is calculated using the browser clock. The cancel-window badge reads Free cancellation or Window closed. Check America/New_York and Asia/Kolkata.",
+      "read": ["cancel-window"],
+      "click": []
+    },
+    {
+      "path": "/pricing",
+      "hint": "The single-price signal shows the advertised single-class price, in dollars. Also check after refresh.",
+      "read": ["single-price"],
+      "click": []
+    },
+    {
+      "path": "/schedule",
+      "hint": "Two test members can open the same class details locally. The spots-left label is an integer followed by 'spots'.",
+      "read": ["spots-left"],
+      "click": ["show-details"]
+    }
+  ],
+  "limits": { "steps": 60, "seconds": 90, "modelUsd": 0.05 }
+}

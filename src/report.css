@@ -1,0 +1,65 @@
+* { box-sizing: border-box }
+:root { color-scheme: light; --ink: #192924; --muted: #54615e; --rule: #d9e0dc }
+body { margin: 0; background: #f6f7f4; color: var(--ink); font: 15px/1.5 -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif }
+.wrap { width: min(92%, 920px); margin-inline: auto }
+header { background: #fff; border-bottom: 1px solid var(--rule) }
+.line, .brand, .overview, .counts, .replay { display: flex; align-items: center; gap: 12px }
+header .line { justify-content: space-between; height: 70px }
+.brand { font-size: 20px; font-weight: 720; letter-spacing: -.7px; gap: 9px }
+code, pre, small { font: 12px/1.6 ui-monospace, 'SFMono-Regular', Consolas, monospace; color: var(--muted); overflow-wrap: anywhere }
+small { display: block; text-transform: uppercase; letter-spacing: .08em; font-size: 11px; font-weight: 600 }
+.overview { justify-content: space-between; margin: 47px 0 38px; flex-wrap: wrap; gap: 25px }
+h1 { font-size: clamp(32px, 4vw, 44px); line-height: 1.18; margin: 6px 0 8px; letter-spacing: -.04em }
+h2 { font-size: 19px; margin: 0; letter-spacing: -.4px }
+.counts { gap: 28px; align-items: stretch }
+.counts > div { flex: 1; text-align: center }
+strong { display: block; font-size: 35px; font-weight: 580; line-height: 1.2; margin-bottom: 6px; font-variant-numeric: tabular-nums }
+.broken { --tone: #ac351c; --fill: #ffede6; --accent: #da603d }
+.kept { --tone: #146447; --fill: #e0f2e9; --accent: #3b966e }
+.unclear { --tone: #765a18; --fill: #f6eed2; --accent: #c09a3f }
+.badge { padding: 4px 10px; background: var(--fill); color: var(--tone); border-radius: 6px; display: inline-flex; gap: 6px; align-items: center }
+.badge, .impact { font-size: 11px; line-height: 1.4; font-weight: 680; text-transform: uppercase; letter-spacing: .055em }
+.badge::before { content: ''; border-radius: 50%; width: 6px; height: 6px; background: var(--accent) }
+.impact { color: var(--muted) }
+.source { margin-left: auto; font-size: 13px }
+.section { margin-bottom: 13px; justify-content: space-between }
+.section span, .meta { font-size: 13px; color: var(--muted) }
+article { background: #fff; border: 1px solid var(--rule); padding: 25px 28px 0; margin-bottom: 18px; border-radius: 14px; box-shadow: 0 2px 4px #172a2110; overflow-wrap: anywhere }
+blockquote { font-size: 21px; line-height: 1.4; letter-spacing: -.03em; font-weight: 590; max-width: 730px; margin: 18px 0 6px }
+p, ul { color: var(--muted); margin: 0 }
+.reason { margin: 19px 0; font-size: 14px }
+.mismatch, .values { display: grid; grid-template-columns: 1fr 1fr 1.15fr; gap: 18px; font-size: 15px; margin-top: 20px; padding: 16px 20px; background: #f8f8f6; border-radius: 9px }
+.mismatch small, .values small { margin-bottom: 5px }
+.mismatch b, .replay > b { color: var(--tone) }
+.mismatch > div:last-child { font: 12px/1.4 ui-monospace, monospace }
+.replay { align-items: baseline; flex-wrap: wrap; font-size: 13px; margin: -6px 0 18px }
+.replay details { max-width: 100% }
+pre { white-space: pre-wrap; padding: 16px; background: #f6f7f4; border-radius: 8px }
+summary { cursor: pointer; color: #20564d }
+summary:hover { text-decoration: underline }
+.traces { border-top: 1px solid var(--rule); margin-top: 20px; padding: 15px 0; font-size: 14px }
+.traces > summary { font-weight: 620 }
+.traces > summary span { float: right; color: var(--muted); font-size: 12px; font-weight: normal }
+.attempt { margin-top: 15px; border-top: 1px dashed var(--rule); padding: 13px 0 0 }
+.attempt summary b { display: inline-block; min-width: 75px }
+.attempt .badge { float: right }
+li { margin: 7px 0 }
+.values { grid-template-columns: 1fr 1fr; margin: 10px 0; font-size: 14px }
+.image { margin: 8px 0 0; font-size: 13px }
+img { width: 100%; height: auto; margin-top: 10px; border: 1px solid var(--rule); border-radius: 10px }
+.scope { margin: 38px 0 54px; font-size: 14px }
+ul { padding-left: 19px; margin: 12px 0 24px }
+.meta { padding-top: 16px; border-top: 1px solid var(--rule) }
+@media(max-width: 650px) {
+  .overview { margin: 30px 0 }
+  .counts { width: 100%; gap: 8px }
+  header code { max-width: 135px; text-align: right; font-size: 10px }
+  article { padding: 20px 16px 0 }
+  article .line { flex-wrap: wrap; gap: 9px }
+  blockquote { font-size: 18px }
+  .mismatch, .values { grid-template-columns: 1fr; gap: 10px }
+  .attempt .badge { float: none; margin: 7px 0 0 }
+  .attempt summary code { display: block }
+  ol { padding-left: 18px }
+}
+@media print { body { background: white } article { break-inside: avoid; box-shadow: none } }
