@@ -89,3 +89,18 @@ npm run pc -- --help
 ```
 
 The tests exercise the tool contract with mocked HTTP, input boundaries, approval integrity, budget enforcement, redaction, impact ordering, and replay classification. They do not approve a staging run.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["Promise-check-"]
+    root --> n0["src/ (9 files): Core source"]
+    root --> n1["demo/ (4 files): Project file"]
+    root --> n2["tests/ (3 files): Automated tests"]
+    root --> n3["examples/ (1 files): Example inputs"]
+    root --> n4["package.json: Node.js manifest & scripts"]
+    root --> n5["playwright.config.ts: Project file"]
+```
